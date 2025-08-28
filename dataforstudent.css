@@ -1,0 +1,24 @@
+body{
+  background-color: rgb(33, 77, 104);
+ font-family: "Noto Kufi Arabic", sans-serif;
+  direction: rtl;
+
+}
+
+.data{
+  background-color: white;
+  width: 50%;
+  margin-right: 27%;
+  height: 300px;
+  border-radius: 8px;
+}
+h2{
+  text-align: center;
+  color:  rgb(33, 77, 104);
+  margin-top: 9px;
+
+}
+
+.data h3{
+color: red;
+}

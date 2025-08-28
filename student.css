@@ -1,0 +1,60 @@
+body{
+  background-color:  rgb(6, 202, 212);
+  font-family: "Noto Kufi Arabic", sans-serif;
+  direction: rtl;
+
+}
+
+#form{
+
+float: right;
+text-align: center;
+color: whitesmoke;
+margin-right:31%;
+background-color: rgb(19, 100, 130);
+backdrop-filter: blur(20px);
+padding: 4px;
+border-radius: 50px;
+height: 100vh;
+border-color: white;
+width: 40%;
+}
+
+main button{
+margin-top: 8px;
+border: 2px solid;
+background-color: white;
+color: rgb(6, 202, 212);
+width: 50%;
+font-family: "Noto Kufi Arabic", sans-serif;
+border-radius: 20px;
+}
+
+ main button:hover{
+  background-color:  rgb(6, 202, 212);
+  color: white;
+}
+
+
+input{
+  font-family: "Noto Kufi Arabic", sans-serif;
+  border-radius: 30px;
+  text-align: center;
+  padding: 2px;
+  width: 70%;
+  border-style: solid;
+  border-color:rgb(115, 197, 249) ;
+  outline: none;
+ 
+}
+
+.input:focus{
+  border-style: solid;
+  border-color:rgb(115, 197, 249) ;
+}
+
+
+.back{
+  outline: none;
+  background-color: rgb(115, 197, 249);
+}
